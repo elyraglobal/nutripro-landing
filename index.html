@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nutripro — Blend Your Healthy Lifestyle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+    <div class="pl-inner">
+        <div class="pl-logo">nutripro</div>
+        <div class="pl-bar-track"><div class="pl-bar" id="plBar"></div></div>
+        <p class="pl-caption">crafting your experience</p>
+    </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+    <a class="nav-logo" href="#">nutripro</a>
+    <div class="nav-center">
+        <a href="#pin-features">Product</a>
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Reviews</a>
+    </div>
+    <button class="nav-cta mag-btn">Buy Now</button>
+    <div class="nav-progress" id="navProgress"></div>
+</nav>
+
+<!-- ═══ 1. HERO ═══════════════════════════════════ -->
+<section class="hero" id="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="../blenderkling.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="hero-content">
+        <p class="hero-eyebrow split-word">500W · 22000 RPM · Compact Powerhouse</p>
+        <h1 class="hero-h1">
+            <span class="h1-row">
+                <span class="h1-word h1-w1">Blend</span>
+                <span class="h1-word h1-w2">Your</span>
+            </span>
+            <span class="h1-row">
+                <span class="h1-word h1-w3 h1-italic gold">Healthy</span>
+            </span>
+            <span class="h1-row">
+                <span class="h1-word h1-w4">Lifestyle.</span>
+            </span>
+        </h1>
+        <p class="hero-sub">Powerful nutrition in seconds. Built for athletes, professionals, and everyone in between.</p>
+        <div class="hero-btns">
+            <button class="btn-gold mag-btn">Get Yours Today</button>
+            <button class="btn-ghost mag-btn" id="heroScroll">See the Machine ↓</button>
+        </div>
+    </div>
+
+    <div class="hero-scroll">
+        <div class="scroll-pill">
+            <div class="scroll-wheel"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ 2. BRAND BAR ═══════════════════════════════ -->
+<div class="brand-bar">
+    <div class="brand-bar-inner">
+        <div class="bb-item"><span class="bb-num">500</span><span class="bb-unit">W</span><span class="bb-label">Motor Power</span></div>
+        <div class="bb-divider"></div>
+        <div class="bb-item"><span class="bb-num">22,000</span><span class="bb-unit">RPM</span><span class="bb-label">Blade Speed</span></div>
+        <div class="bb-divider"></div>
+        <div class="bb-item"><span class="bb-num">4.4</span><span class="bb-unit">★</span><span class="bb-label">Avg Rating</span></div>
+        <div class="bb-divider"></div>
+        <div class="bb-item"><span class="bb-num">80K+</span><span class="bb-unit"></span><span class="bb-label">Reviews</span></div>
+        <div class="bb-divider"></div>
+        <div class="bb-item"><span class="bb-num">6</span><span class="bb-unit">in 1</span><span class="bb-label">Functions</span></div>
+    </div>
+</div>
+
+<!-- ═══ 3. MARQUEE ════════════════════════════════ -->
+<div class="marquee-wrap">
+    <div class="marquee-track">
+        <div class="marquee-inner">
+            <span>nutripro</span><span class="mdot">·</span>
+            <span>Blend Your Life</span><span class="mdot">·</span>
+            <span>22000 RPM</span><span class="mdot">·</span>
+            <span>500W Motor</span><span class="mdot">·</span>
+            <span>Smoothies. Shakes. Energy.</span><span class="mdot">·</span>
+            <span>Compact Powerhouse</span><span class="mdot">·</span>
+            <span>nutripro</span><span class="mdot">·</span>
+            <span>Blend Your Life</span><span class="mdot">·</span>
+            <span>22000 RPM</span><span class="mdot">·</span>
+            <span>500W Motor</span><span class="mdot">·</span>
+            <span>Smoothies. Shakes. Energy.</span><span class="mdot">·</span>
+            <span>Compact Powerhouse</span><span class="mdot">·</span>
+        </div>
+    </div>
+</div>
+
+<!-- ═══ 4. PINNED PRODUCT REVEAL ══════════════════ -->
+<section class="pin-section" id="pin-features">
+    <div class="pin-container">
+
+        <!-- LEFT — sticky product -->
+        <div class="pin-left" id="pinLeft">
+            <div class="pin-product-wrap" id="pinProduct3d">
+                <div class="pin-glow" id="pinGlow"></div>
+                <img src="../blender with no fruits.jpg" alt="nutripro blender" class="pin-img" id="pinImg">
+                <div class="pin-ring ring-1"></div>
+                <div class="pin-ring ring-2"></div>
+            </div>
+            <div class="pin-dots">
+                <span class="pdot active" data-i="0"></span>
+                <span class="pdot" data-i="1"></span>
+                <span class="pdot" data-i="2"></span>
+                <span class="pdot" data-i="3"></span>
+            </div>
+        </div>
+
+        <!-- RIGHT — scrolling panels -->
+        <div class="pin-right">
+            <div class="pin-panel" data-n="0">
+                <div class="pp-tag">Feature 01</div>
+                <h3 class="pp-title">500W<br>Brushless Motor</h3>
+                <p class="pp-body">Industrial-grade power in a compact body. The 500W brushless motor operates at 22,000 RPM — crushing ice, seeds, nuts, and frozen ingredients without missing a beat.</p>
+                <div class="pp-spec-row">
+                    <div class="pp-spec"><span>500W</span><label>Power</label></div>
+                    <div class="pp-spec"><span>22K</span><label>RPM</label></div>
+                    <div class="pp-spec"><span>30s</span><label>Blend Time</label></div>
+                </div>
+            </div>
+            <div class="pin-panel" data-n="1">
+                <div class="pp-tag">Feature 02</div>
+                <h3 class="pp-title">3 Jars,<br>2 Blades</h3>
+                <p class="pp-body">Everything in one box. Three jar sizes cover every use case — from 0.5L sipper smoothies to full-capacity juicing. Two precision-ground stainless steel blades for wet and dry grinding.</p>
+                <div class="pp-spec-row">
+                    <div class="pp-spec"><span>3</span><label>Jar Sizes</label></div>
+                    <div class="pp-spec"><span>2</span><label>Blade Types</label></div>
+                    <div class="pp-spec"><span>0.5L</span><label>Sipper</label></div>
+                </div>
+            </div>
+            <div class="pin-panel" data-n="2">
+                <div class="pp-tag">Feature 03</div>
+                <h3 class="pp-title">Six<br>Functions</h3>
+                <p class="pp-body">Not just a blender. Juice, mince, grate, chutney grind, dry blend, and smoothie — all in one machine. Replace six appliances with one compact, powerful unit.</p>
+                <div class="pp-spec-row">
+                    <div class="pp-spec"><span>6</span><label>Modes</label></div>
+                    <div class="pp-spec"><span>Yes</span><label>Dry Grind</label></div>
+                    <div class="pp-spec"><span>Yes</span><label>Juicing</label></div>
+                </div>
+            </div>
+            <div class="pin-panel" data-n="3">
+                <div class="pp-tag">Feature 04</div>
+                <h3 class="pp-title">Go-Anywhere<br>Design</h3>
+                <p class="pp-body">Compact footprint. Non-slip stabilising feet. The portable sipper jar goes straight to the gym. ABS + food-grade plastic body is dishwasher safe and built to last.</p>
+                <div class="pp-spec-row">
+                    <div class="pp-spec"><span>ABS</span><label>Material</label></div>
+                    <div class="pp-spec"><span>Yes</span><label>Non-Slip</label></div>
+                    <div class="pp-spec"><span>Easy</span><label>Clean</label></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ═══ 5. POWER STAT ════════════════════════════ -->
+<section class="power-section" id="power">
+    <div class="power-inner">
+        <span class="section-tag">The Engine</span>
+        <div class="power-num-wrap">
+            <span class="power-num" id="powerNum">0</span>
+            <span class="power-suffix">W</span>
+        </div>
+        <p class="power-label">Raw Motor Power</p>
+        <p class="power-desc">Brushless motor technology. Consistent power delivery from first blend to thousandth. Zero performance drop-off.</p>
+    </div>
+</section>
+
+<!-- ═══ 6. FEATURES GRID ══════════════════════════ -->
+<section class="features" id="features">
+    <div class="features-inner">
+        <div class="features-head">
+            <span class="section-tag">What It Does</span>
+            <h2 class="features-h2">More than<br><em>a blender.</em></h2>
+        </div>
+        <div class="features-grid">
+            <div class="fg-card">
+                <div class="fg-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.2"/><path d="M14 7v7l5 3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+                </div>
+                <h4>Smoothie Maker</h4>
+                <p>Silky-smooth blends with fresh or frozen fruit. Pre-workout to post-gym — covered in under 30 seconds.</p>
+            </div>
+            <div class="fg-card">
+                <div class="fg-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M7 22l3-12h8l3 12H7z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M11 10V8a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.2"/></svg>
+                </div>
+                <h4>Dry Grinding</h4>
+                <p>Spices, grains, and nuts to perfect consistency. Switch blades, switch modes — same machine.</p>
+            </div>
+            <div class="fg-card">
+                <div class="fg-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="6" y="11" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M10 11V8a4 4 0 018 0v3" stroke="currentColor" stroke-width="1.2"/><circle cx="14" cy="17" r="2" fill="currentColor"/></svg>
+                </div>
+                <h4>Portable Sipper</h4>
+                <p>Blend and go. The 0.5L sipper jar is your gym companion — blend in, lid on, walk out.</p>
+            </div>
+            <div class="fg-card">
+                <div class="fg-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4a10 10 0 100 20A10 10 0 0014 4z" stroke="currentColor" stroke-width="1.2"/><path d="M9 14c0-2.76 2.24-5 5-5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M14 14l4 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+                </div>
+                <h4>Chutney & Juicing</h4>
+                <p>Centrifugal juicing. Chutney grinding. Mincing and grating. Six appliances replaced by one.</p>
+            </div>
+            <div class="fg-card">
+                <div class="fg-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4l2.5 7h7l-5.7 4 2.2 7L14 18l-6 4 2.2-7L4.5 11h7z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+                </div>
+                <h4>4.4 ★ Rated</h4>
+                <p>Over 80,000 verified reviews. Trusted by fitness lovers, home chefs, and busy professionals.</p>
+            </div>
+            <div class="fg-card">
+                <div class="fg-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M7 14l5 5 9-10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <h4>Easy Clean</h4>
+                <p>Rinse with warm water and a drop of soap. Jars are dishwasher-safe. Clean in under 60 seconds.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ 7. GALLERY (video frames) ═════════════════ -->
+<section class="gallery" id="gallery">
+    <div class="gallery-head">
+        <span class="section-tag">In Action</span>
+        <h2 class="gallery-h2">Watch it work.</h2>
+    </div>
+    <div class="gallery-grid">
+        <div class="gal-item gal-large">
+            <img src="../frames/frame_002.jpg" alt="Fruits drop in" class="gal-img">
+            <div class="gal-label">Fruits in motion</div>
+        </div>
+        <div class="gal-col">
+            <div class="gal-item">
+                <img src="../frames/frame_004.jpg" alt="Juice pour" class="gal-img">
+                <div class="gal-label">Juice loading</div>
+            </div>
+            <div class="gal-item">
+                <img src="../frames/frame_006.jpg" alt="Final blend" class="gal-img">
+                <div class="gal-label">Ready to blend</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ 8. TESTIMONIALS ═══════════════════════════ -->
+<section class="testimonials" id="testimonials">
+    <div class="testi-inner">
+        <span class="section-tag centered">What People Say</span>
+        <h2 class="testi-h2">80,000+ happy customers.</h2>
+        <div class="testi-grid">
+            <div class="testi-card">
+                <div class="testi-stars">★★★★★</div>
+                <p class="testi-quote">"As a fitness trainer, I recommend nutripro to every client. The 500W motor handles frozen fruit, protein powder, and ice without slowing down. It's the real deal."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">RK</div>
+                    <div>
+                        <strong>Rahul K.</strong>
+                        <span>Certified Fitness Trainer, Mumbai</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card testi-featured">
+                <div class="testi-stars">★★★★★</div>
+                <p class="testi-quote">"Finally a blender compact enough for my studio apartment but powerful enough for daily green smoothies. The sipper bottle is a genius touch — I blend and walk right out the door."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">PS</div>
+                    <div>
+                        <strong>Priya S.</strong>
+                        <span>Nutritionist & Wellness Coach</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card">
+                <div class="testi-stars">★★★★☆</div>
+                <p class="testi-quote">"I was skeptical about a 500W blender but this thing destroys anything I put in it. Morning protein shakes, post-workout smoothies, even chutneys. Best kitchen purchase of the year."</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">AM</div>
+                    <div>
+                        <strong>Arjun M.</strong>
+                        <span>Software Engineer & Gym Enthusiast</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ 9. IN THE BOX ════════════════════════════ -->
+<section class="inbox-section" id="inbox">
+    <div class="inbox-inner">
+        <span class="section-tag">In The Box</span>
+        <h2 class="inbox-h2">Everything included.</h2>
+        <div class="inbox-grid">
+            <div class="ib-item">
+                <span class="ib-num">01</span>
+                <div class="ib-line"></div>
+                <h4>Blender Base</h4>
+                <p>500W motor unit with non-slip anti-vibration feet</p>
+            </div>
+            <div class="ib-item">
+                <span class="ib-num">02</span>
+                <div class="ib-line"></div>
+                <h4>3 Jars</h4>
+                <p>Multiple capacities — wet grind, dry grind, juicing</p>
+            </div>
+            <div class="ib-item">
+                <span class="ib-num">03</span>
+                <div class="ib-line"></div>
+                <h4>2 Blades</h4>
+                <p>Stainless steel wet blade + dry grinding blade</p>
+            </div>
+            <div class="ib-item">
+                <span class="ib-num">04</span>
+                <div class="ib-line"></div>
+                <h4>Sipper Bottle</h4>
+                <p>0.5L portable travel jar — gym-bag ready</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══ 10. CTA ══════════════════════════════════ -->
+<section class="cta-section" id="cta">
+    <div class="cta-orb"></div>
+    <div class="cta-inner">
+        <span class="section-tag centered">Get Started</span>
+        <h2 class="cta-h2">Fuel<br><em>Your Day.</em></h2>
+        <p class="cta-sub">Join 80,000+ customers who've made nutripro their daily ritual. Smoothies, shakes, juices, and more — in 30 seconds flat.</p>
+        <div class="cta-badges">
+            <span class="cta-badge">★ 4.4 Rated</span>
+            <span class="cta-badge">Free Delivery</span>
+            <span class="cta-badge">1 Year Warranty</span>
+            <span class="cta-badge">60-Day Returns</span>
+        </div>
+        <button class="btn-gold btn-xl mag-btn">Buy Now</button>
+        <p class="cta-fine">nutripro · Available on Flipkart · Limited Stock</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-inner">
+        <span class="footer-brand">nutripro</span>
+        <span class="footer-copy">© 2026 nutripro. Premium blending, engineered for life.</span>
+        <span class="footer-right">Designed for champions.</span>
+    </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.23/dist/lenis.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
