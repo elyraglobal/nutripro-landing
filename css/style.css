@@ -123,32 +123,6 @@ em    { font-style: italic; color: var(--gold); }
 }
 .btn-ghost:hover { color: var(--w); border-color: var(--w70); }
 
-/* ─── CUSTOM CURSOR ──────────────────────── */
-.cursor-dot {
-    position: fixed;
-    width: 6px; height: 6px;
-    background: var(--gold);
-    border-radius: 50%;
-    top: 0; left: 0;
-    pointer-events: none;
-    z-index: 9999;
-    transform: translate(-50%,-50%);
-    transition: width .2s, height .2s, background .2s;
-}
-.cursor-ring {
-    position: fixed;
-    width: 36px; height: 36px;
-    border: 1.5px solid rgba(201,169,110,.55);
-    border-radius: 50%;
-    top: 0; left: 0;
-    pointer-events: none;
-    z-index: 9998;
-    transform: translate(-50%,-50%);
-    transition: width .3s var(--ease), height .3s var(--ease), border-color .2s;
-}
-body.cursor-hover .cursor-dot { width: 10px; height: 10px; }
-body.cursor-hover .cursor-ring { width: 56px; height: 56px; border-color: var(--gold); }
-
 /* ─── PRELOADER ──────────────────────────── */
 .preloader {
     position: fixed;

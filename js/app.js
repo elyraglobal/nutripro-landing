@@ -70,34 +70,6 @@ function startHeroAnim() {
     });
 }
 
-/* ── CUSTOM CURSOR ─────────────────────── */
-(function initCursor() {
-    const dot  = q('#cursorDot');
-    const ring = q('#cursorRing');
-    if (!dot || !ring) return;
-
-    let mx = window.innerWidth/2, my = window.innerHeight/2;
-    let rx = mx, ry = my;
-
-    document.addEventListener('mousemove', e => {
-        mx = e.clientX; my = e.clientY;
-        gsap.to(dot, { x:mx, y:my, duration:.1, ease:'none' });
-    });
-
-    /* ring follows with lag */
-    gsap.ticker.add(() => {
-        rx += (mx - rx) * .12;
-        ry += (my - ry) * .12;
-        gsap.set(ring, { x: rx, y: ry });
-    });
-
-    /* hover on interactive elements */
-    const hoverEls = qa('a, button, .gal-item, .fg-card, .testi-card, .pdot');
-    hoverEls.forEach(el => {
-        el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
-        el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
-    });
-})();
 
 /* ── NAV SCROLL PROGRESS ───────────────── */
 (function initNavProgress() {
